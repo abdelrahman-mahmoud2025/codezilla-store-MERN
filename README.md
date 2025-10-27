@@ -1,6 +1,6 @@
 # CodeZilla Store - Full-Stack MERN E-commerce Platform
 
-![CodeZilla Store Banner](https://user-images.githubusercontent.com/810438/218338139-46345725-5193-4670-8703-d3433715f05d.png) 
+![CodeZilla Store Banner](https://code2z.netlify.app/favIcon.png) 
 
 Welcome to CodeZilla Store, a complete e-commerce solution built with the MERN stack (MongoDB, Express.js, React, Node.js). This project serves as a practical, real-world example of a modern web application, featuring a secure backend API and a responsive, interactive frontend.
 
